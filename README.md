@@ -1,35 +1,56 @@
 
 # Smart Business Sales Forecasting & Analytics System
 
-## About the Project
-This project analyzes historical business sales data and predicts future sales using Linear Regression.
+## Project Overview
+A Python-based project that helps businesses analyze historical sales data and forecast future sales.
 
 ## Features
-- Sales Data Cleaning
-- Business Sales Analysis
-- Monthly Sales Visualization
-- Best Selling Products Analysis
-- Country-wise Revenue Analysis
-- Future Sales Forecasting
-- Model Evaluation
-- Interactive Streamlit Dashboard
-- Date and Country Filters
-- Downloadable Sales Reports
+- Sales data analysis
+- Revenue and order calculation
+- Top 10 products analysis
+- Country-wise sales analysis
+- Monthly sales trends
+- Sales charts and visualizations
+- Future sales forecasting using Linear Regression
+- Model evaluation using MAE, RMSE and MAPE
+- Interactive Streamlit dashboard
+- Country and date filters
+- CSV download option
 
 ## Technologies Used
 - Python
 - Pandas
 - NumPy
 - Matplotlib
-- Scikit-learn (installed; forecasting currently uses NumPy)
 - Streamlit
+- Git and GitHub
+
+## Dataset
+This project uses the Online Retail dataset from the UCI Machine Learning Repository.
+
+Dataset: https://archive.ics.uci.edu/dataset/352/online+retail
+
+Note: Dataset files are not included in this public repository.
 
 ## How to Run
-1. Install required Python libraries.
-2. Keep the dataset inside the dataset folder.
-3. Run the dashboard:
+1. Clone this repository.
+2. Install the required Python libraries.
+3. Add the required CSV files inside the dataset folder.
+4. Run the dashboard using:
 
-   python -m streamlit run main.py
+```bash
+python -m streamlit run main.py
+```
 
-## Project Type
-Machine Learning | Data Analytics | Sales Forecasting
+## Machine Learning
+Linear Regression using NumPy is used for sales forecasting.
+
+Model evaluation metrics:
+- MAE
+- RMSE
+- MAPE
+
+## Author
+Raunak Sharma
+
+B.Tech – Artificial Intelligence and Machine Learning
