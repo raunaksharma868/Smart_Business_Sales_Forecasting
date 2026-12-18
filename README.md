@@ -54,3 +54,20 @@ Model evaluation metrics:
 Raunak Sharma
 
 B.Tech – Artificial Intelligence and Machine Learning
+
+## Project Visualizations
+
+### Monthly Sales Trend
+![Monthly Sales](reports/monthly_sales.png)
+
+### Top 10 Products
+![Top Products](reports/top_products.png)
+
+### Country-wise Sales
+![Country Sales](reports/country_sales.png)
+
+### Sales Forecast
+![Sales Forecast](reports/sales_forecast.png)
+
+### Model Performance
+![Model Performance](reports/model_performance.png)
