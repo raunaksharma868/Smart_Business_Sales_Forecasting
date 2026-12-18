@@ -16,7 +16,7 @@ st.title("📊 Smart Business Sales Dashboard")
 st.write("Sales Analytics and Future Sales Forecasting")
 
 # Load dataset
-data = pd.read_csv("dataset/cleaned_sales.csv")
+data = pd.read_csv("demo_data/cleaned_sales.csv")
 
 data["InvoiceDate"] = pd.to_datetime(data["InvoiceDate"])
 
@@ -140,9 +140,9 @@ plt.close(fig3)
 # Future sales forecast
 st.subheader("Future Sales Forecast")
 
-if os.path.exists("dataset/sales_forecast.csv"):
+if os.path.exists("demo_data/sales_forecast.csv"):
 
-    forecast = pd.read_csv("dataset/sales_forecast.csv")
+    forecast = pd.read_csv("demo_data/sales_forecast.csv")
 
     st.dataframe(forecast, use_container_width=True)
 
@@ -170,9 +170,9 @@ else:
 # Model evaluation
 st.subheader("Model Performance")
 
-if os.path.exists("dataset/model_evaluation.csv"):
+if os.path.exists("demo_data/model_evaluation.csv"):
 
-    evaluation = pd.read_csv("dataset/model_evaluation.csv")
+    evaluation = pd.read_csv("demo_data/model_evaluation.csv")
 
     actual = evaluation["Actual_Revenue"]
     predicted = evaluation["Predicted_Revenue"]
